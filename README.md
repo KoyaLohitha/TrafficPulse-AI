@@ -105,16 +105,7 @@ The application provides:
 **Framework:** Streamlit
 
 **Detection Model:** YOLO11
-## 📸 Application Screenshots
 
-### Main Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Vehicle Detection
-![Vehicle Detection](screenshots/vehicle-detection.png)
-
-### Traffic Analysis Results
-![Analysis Results](screenshots/analysis-results.png)
 
 ---
 
